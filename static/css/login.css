@@ -1,0 +1,688 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    min-height: 100vh;
+
+    background: #070b14;
+
+    color: white;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   MAIN PAGE
+========================================= */
+
+.page-container {
+
+    min-height: 100vh;
+
+    display: grid;
+
+    grid-template-columns: 58% 42%;
+}
+
+
+/* =========================================
+   LEFT SECTION
+========================================= */
+
+.left-section {
+
+    padding: 55px 8%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    border-right: 1px solid #1e293b;
+
+    background:
+        radial-gradient(
+            circle at 20% 50%,
+            rgba(37, 99, 235, 0.10),
+            transparent 45%
+        );
+}
+
+
+/* BRAND */
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+}
+
+
+.brand-icon {
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 14px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #3a171c;
+
+    color: #ff5a5f;
+
+    font-size: 25px;
+}
+
+
+.brand h2 {
+
+    font-size: 23px;
+
+    margin-bottom: 3px;
+
+    letter-spacing: 0.5px;
+}
+
+
+.brand p {
+
+    color: #64748b;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.main-content {
+
+    max-width: 720px;
+}
+
+
+.system-label {
+
+    color: #38bdf8;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+
+.main-content h1 {
+
+    font-size: clamp(38px, 4vw, 62px);
+
+    line-height: 1.08;
+
+    font-weight: 700;
+}
+
+
+.main-content h1 span {
+
+    display: block;
+
+    color: #38bdf8;
+
+    margin-top: 8px;
+}
+
+
+.description {
+
+    color: #94a3b8;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    max-width: 650px;
+
+    margin-top: 25px;
+}
+
+
+/* =========================================
+   TECHNOLOGY BOX
+========================================= */
+
+.technology-box {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 30px;
+}
+
+
+.tech {
+
+    border: 1px solid #263244;
+
+    background: #0d1422;
+
+    padding: 10px 15px;
+
+    border-radius: 8px;
+
+    color: #cbd5e1;
+
+    font-size: 13px;
+}
+
+
+.tech i {
+
+    color: #38bdf8;
+
+    margin-right: 7px;
+}
+
+
+/* =========================================
+   PARAMETERS
+========================================= */
+
+.parameters {
+
+    margin-top: 40px;
+}
+
+
+.parameters > p {
+
+    color: #64748b;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+
+.parameter-list {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+}
+
+
+.parameter-list span {
+
+    color: #cbd5e1;
+
+    font-size: 13px;
+}
+
+
+.parameter-list i {
+
+    color: #22c55e;
+
+    margin-right: 5px;
+}
+
+
+/* =========================================
+   LEFT FOOTER
+========================================= */
+
+.footer-left {
+
+    color: #475569;
+
+    font-size: 12px;
+}
+
+
+.footer-left i {
+
+    color: #38bdf8;
+
+    margin-right: 6px;
+}
+
+
+/* =========================================
+   RIGHT SECTION
+========================================= */
+
+.right-section {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 40px;
+
+    background: #0a101d;
+}
+
+
+/* =========================================
+   LOGIN CARD
+========================================= */
+
+.login-card {
+
+    width: 100%;
+
+    max-width: 430px;
+
+    padding: 42px;
+
+    border-radius: 20px;
+
+    background: #0f172a;
+
+    border: 1px solid #263244;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.45);
+}
+
+
+/* =========================================
+   LOGIN ICON
+========================================= */
+
+.login-icon {
+
+    width: 58px;
+
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background: #172554;
+
+    color: #60a5fa;
+
+    font-size: 22px;
+
+    margin-bottom: 25px;
+}
+
+
+.login-card h2 {
+
+    font-size: 28px;
+
+    margin-bottom: 8px;
+}
+
+
+.login-description {
+
+    color: #64748b;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.error-message {
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    margin-bottom: 20px;
+
+    background: #3b1518;
+
+    border: 1px solid #7f1d1d;
+
+    color: #fca5a5;
+
+    font-size: 13px;
+}
+
+
+.error-message i {
+
+    margin-right: 7px;
+}
+
+
+/* =========================================
+   INPUT GROUP
+========================================= */
+
+.input-group {
+
+    margin-bottom: 20px;
+}
+
+
+.input-group label {
+
+    display: block;
+
+    color: #cbd5e1;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+
+.input-box {
+
+    height: 52px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 15px;
+
+    background: #080d18;
+
+    border: 1px solid #263244;
+
+    border-radius: 10px;
+
+    transition: 0.25s;
+}
+
+
+.input-box:focus-within {
+
+    border-color: #38bdf8;
+
+    box-shadow:
+        0 0 0 3px rgba(56, 189, 248, 0.08);
+}
+
+
+.input-box > i {
+
+    width: 28px;
+
+    color: #64748b;
+}
+
+
+.input-box input {
+
+    flex: 1;
+
+    height: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 14px;
+}
+
+
+.input-box input::placeholder {
+
+    color: #475569;
+}
+
+
+/* =========================================
+   PASSWORD EYE
+========================================= */
+
+.eye-button {
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: #64748b;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+
+.eye-button:hover {
+
+    color: #38bdf8;
+}
+
+
+/* =========================================
+   REMEMBER ME
+========================================= */
+
+.remember {
+
+    color: #64748b;
+
+    font-size: 12px;
+
+    margin: 4px 0 22px;
+}
+
+
+.remember input {
+
+    margin-right: 6px;
+
+    accent-color: #2563eb;
+}
+
+
+/* =========================================
+   LOGIN BUTTON
+========================================= */
+
+.login-button {
+
+    width: 100%;
+
+    height: 53px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    cursor: pointer;
+
+    transition: all 0.25s;
+}
+
+
+.login-button:hover {
+
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 30px rgba(37, 99, 235, 0.25);
+}
+
+
+.login-button:active {
+
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   SECURITY
+========================================= */
+
+.security {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    border-top: 1px solid #1e293b;
+
+    margin-top: 30px;
+
+    padding-top: 20px;
+}
+
+
+.security > i {
+
+    color: #22c55e;
+
+    font-size: 20px;
+}
+
+
+.security strong {
+
+    display: block;
+
+    font-size: 12px;
+}
+
+
+.security small {
+
+    display: block;
+
+    color: #64748b;
+
+    font-size: 11px;
+
+    margin-top: 3px;
+}
+
+
+/* =========================================
+   BOTTOM TEXT
+========================================= */
+
+.bottom-text {
+
+    color: #475569;
+
+    font-size: 11px;
+
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .page-container {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .left-section {
+
+        display: none;
+    }
+
+
+    .right-section {
+
+        min-height: 100vh;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .right-section {
+
+        padding: 20px;
+    }
+
+
+    .login-card {
+
+        padding: 30px 22px;
+    }
+
+}

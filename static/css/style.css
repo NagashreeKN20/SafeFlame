@@ -1,0 +1,891 @@
+/* ============================================================
+   SAFEFLAME AI
+   COMMON STYLE
+============================================================ */
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin: 0;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background:
+        #0f172a;
+
+    color:
+        #e5e7eb;
+}
+
+
+/* ============================================================
+   NAVBAR
+============================================================ */
+
+.navbar {
+
+    background:
+        #111827;
+
+    padding:
+        16px 25px;
+
+    border-bottom:
+        1px solid #263244;
+
+}
+
+
+.navbar-brand {
+
+    font-size:
+        22px;
+
+    font-weight:
+        700;
+
+    color:
+        #ffffff;
+
+    text-decoration:
+        none;
+
+}
+
+
+.navbar-brand i {
+
+    color:
+        #ef4444;
+
+    margin-right:
+        8px;
+
+}
+
+
+.nav-links {
+
+    display:
+        flex;
+
+    gap:
+        18px;
+
+}
+
+
+.nav-links a {
+
+    color:
+        #cbd5e1;
+
+    text-decoration:
+        none;
+
+    font-weight:
+        500;
+
+}
+
+
+.nav-links a:hover {
+
+    color:
+        #ffffff;
+
+}
+
+
+#connectionStatus {
+
+    color:
+        #ef4444;
+
+    font-weight:
+        bold;
+
+}
+
+
+/* ============================================================
+   MAIN
+============================================================ */
+
+.main-container {
+
+    padding:
+        35px;
+
+}
+
+
+/* ============================================================
+   TITLE
+============================================================ */
+
+.title-section {
+
+    margin-bottom:
+        30px;
+
+}
+
+
+.title-section h1 {
+
+    font-size:
+        32px;
+
+    font-weight:
+        700;
+
+}
+
+
+.title-section p {
+
+    color:
+        #94a3b8;
+
+}
+
+
+/* ============================================================
+   HERO
+============================================================ */
+
+.hero {
+
+    text-align:
+        center;
+
+    padding:
+        60px 20px;
+
+    background:
+        #111827;
+
+    border-radius:
+        18px;
+
+    border:
+        1px solid #263244;
+
+}
+
+
+.hero-icon {
+
+    font-size:
+        70px;
+
+    color:
+        #ef4444;
+
+    margin-bottom:
+        20px;
+
+}
+
+
+.hero h1 {
+
+    font-size:
+        45px;
+
+    font-weight:
+        800;
+
+}
+
+
+.hero h3 {
+
+    color:
+        #cbd5e1;
+
+}
+
+
+.hero p {
+
+    color:
+        #94a3b8;
+
+    max-width:
+        750px;
+
+    margin:
+        20px auto;
+
+}
+
+
+/* ============================================================
+   BUTTONS
+============================================================ */
+
+.home-buttons {
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    gap:
+        15px;
+
+}
+
+
+/* ============================================================
+   SENSOR CARD
+============================================================ */
+
+.sensor-card {
+
+    background:
+        #111827;
+
+    border:
+        1px solid #263244;
+
+    border-radius:
+        16px;
+
+    padding:
+        25px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        18px;
+
+    min-height:
+        140px;
+
+}
+
+
+.sensor-card h5 {
+
+    color:
+        #94a3b8;
+
+}
+
+
+.sensor-card h2 {
+
+    font-size:
+        30px;
+
+    margin:
+        0;
+
+}
+
+
+.sensor-card small {
+
+    font-size:
+        14px;
+
+    color:
+        #94a3b8;
+
+}
+
+
+/* ============================================================
+   ICON
+============================================================ */
+
+.icon {
+
+    width:
+        55px;
+
+    height:
+        55px;
+
+    border-radius:
+        14px;
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    align-items:
+        center;
+
+    font-size:
+        25px;
+
+}
+
+
+.voltage-icon {
+
+    background:
+        #3b1d1d;
+
+    color:
+        #ef4444;
+
+}
+
+
+.current-icon {
+
+    background:
+        #172554;
+
+    color:
+        #60a5fa;
+
+}
+
+
+.temperature-icon {
+
+    background:
+        #422006;
+
+    color:
+        #fb923c;
+
+}
+
+
+.gas-icon {
+
+    background:
+        #1e293b;
+
+    color:
+        #a78bfa;
+
+}
+
+
+/* ============================================================
+   PREDICTION
+============================================================ */
+
+.prediction-card {
+
+    margin-top:
+        30px;
+
+    background:
+        #111827;
+
+    border:
+        1px solid #263244;
+
+    border-radius:
+        16px;
+
+    padding:
+        25px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+}
+
+
+.prediction-result {
+
+    font-size:
+        25px;
+
+    font-weight:
+        700;
+
+}
+
+
+.status-dot {
+
+    display:
+        inline-block;
+
+    width:
+        13px;
+
+    height:
+        13px;
+
+    background:
+        #64748b;
+
+    border-radius:
+        50%;
+
+    margin-right:
+        10px;
+
+}
+
+
+.confidence {
+
+    color:
+        #94a3b8;
+
+}
+
+
+.confidence strong {
+
+    color:
+        #ffffff;
+
+}
+
+
+/* ============================================================
+   SECTION
+============================================================ */
+
+.section-title {
+
+    margin-top:
+        45px;
+
+    margin-bottom:
+        20px;
+
+}
+
+
+.section-title h2 {
+
+    font-size:
+        24px;
+
+}
+
+
+/* ============================================================
+   GRAPH
+============================================================ */
+
+.graph-card {
+
+    background:
+        #111827;
+
+    border:
+        1px solid #263244;
+
+    border-radius:
+        16px;
+
+    padding:
+        20px;
+
+}
+
+
+.chart-container {
+
+    height:
+        300px;
+
+}
+
+
+/* ============================================================
+   STATUS
+============================================================ */
+
+.status-card {
+
+    background:
+        #111827;
+
+    border:
+        1px solid #263244;
+
+    border-radius:
+        16px;
+
+    padding:
+        22px;
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+}
+
+
+.status-icon {
+
+    margin-right:
+        10px;
+
+}
+
+
+.status-on {
+
+    color:
+        #22c55e;
+
+}
+
+
+.status-off {
+
+    color:
+        #ef4444;
+
+}
+
+
+/* ============================================================
+   INFO
+============================================================ */
+
+.info-card {
+
+    background:
+        #111827;
+
+    border:
+        1px solid #263244;
+
+    border-radius:
+        16px;
+
+    padding:
+        30px;
+
+}
+
+
+.info-card p {
+
+    color:
+        #94a3b8;
+
+    line-height:
+        1.8;
+
+}
+
+
+/* ============================================================
+   PREDICTION LARGE
+============================================================ */
+
+.prediction-large-card {
+
+    background:
+        #111827;
+
+    border:
+        1px solid #263244;
+
+    border-radius:
+        20px;
+
+    padding:
+        50px;
+
+    text-align:
+        center;
+
+}
+
+
+.brain {
+
+    font-size:
+        60px;
+
+    color:
+        #8b5cf6;
+
+}
+
+
+.prediction-large-card h1 {
+
+    font-size:
+        50px;
+
+    margin:
+        20px;
+
+}
+
+
+.confidence-box {
+
+    font-size:
+        22px;
+
+    color:
+        #94a3b8;
+
+}
+
+
+.reason-box {
+
+    margin-top:
+        30px;
+
+    padding:
+        20px;
+
+    background:
+        #0f172a;
+
+    border-radius:
+        12px;
+
+}
+
+
+/* ============================================================
+   ALERT
+============================================================ */
+
+.alert-box {
+
+    padding:
+        45px;
+
+    text-align:
+        center;
+
+    border-radius:
+        18px;
+
+}
+
+
+.alert-box i {
+
+    font-size:
+        55px;
+
+}
+
+
+.alert-box h2 {
+
+    margin-top:
+        15px;
+
+}
+
+
+.alert-box.normal {
+
+    background:
+        #052e16;
+
+    color:
+        #22c55e;
+
+}
+
+
+.alert-box.warning {
+
+    background:
+        #422006;
+
+    color:
+        #f59e0b;
+
+}
+
+
+.alert-box.danger {
+
+    background:
+        #450a0a;
+
+    color:
+        #ef4444;
+
+}
+
+
+/* ============================================================
+   METRICS
+============================================================ */
+
+.metric-card {
+
+    background:
+        #111827;
+
+    border:
+        1px solid #263244;
+
+    border-radius:
+        16px;
+
+    padding:
+        25px;
+
+    text-align:
+        center;
+
+}
+
+
+.metric-card i {
+
+    font-size:
+        30px;
+
+    color:
+        #60a5fa;
+
+}
+
+
+.metric-card h5 {
+
+    color:
+        #94a3b8;
+
+    margin-top:
+        12px;
+
+}
+
+
+.metric-card h2 {
+
+    font-size:
+        32px;
+
+}
+
+
+/* ============================================================
+   CONFUSION MATRIX
+============================================================ */
+
+.confusion-card {
+
+    text-align:
+        center;
+
+}
+
+
+.confusion-card img {
+
+    max-width:
+        100%;
+
+    max-height:
+        500px;
+
+}
+
+
+/* ============================================================
+   TABLE
+============================================================ */
+
+.table-card {
+
+    background:
+        #111827;
+
+    border:
+        1px solid #263244;
+
+    border-radius:
+        16px;
+
+    padding:
+        20px;
+
+}
+
+
+.table {
+
+    margin-bottom:
+        0;
+
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media(max-width: 900px) {
+
+    .nav-links {
+
+        display:
+            none;
+
+    }
+
+
+    .prediction-card {
+
+        flex-direction:
+            column;
+
+        gap:
+            15px;
+
+        text-align:
+            center;
+
+    }
+
+
+    .main-container {
+
+        padding:
+            20px;
+
+    }
+
+}
